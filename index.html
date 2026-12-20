@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ablas Sweet &amp; Wedding — Pâtisserie Artisanale &amp; Gâteaux de Mariage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body id="top">
+  <!-- =========================================================
+       SECTION EN-TÊTE (HEADER)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Ablas Sweet & Wedding - Accueil">
+        <img
+          src="assets/img/logo-ablas-dark.png"
+          alt="Ablas Sweet & Wedding"
+          class="brand-logo"
+        />
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+          <li class="has-dropdown">
+            <a href="#carte" class="nav-link">
+              Menu
+              <svg class="chevron-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path
+                  d="M4 6l4 4 4-4"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="#catalogue" data-cat="Gâteaux &amp; entremets">Gâteaux</a></li>
+              <li><a href="#commander">Wedding Cake</a></li>
+              <li><a href="#catalogue" data-cat="Pâtisserie tunisienne">Pâtisserie tunisienne</a></li>
+              <li><a href="#catalogue" data-cat="Biscuits &amp; petits fours">Biscuits &amp; Petits fours</a></li>
+              <li><a href="#catalogue" data-cat="Viennoiseries">Viennoiseries</a></li>
+            </ul>
+          </li>
+          <li><a href="#specialites" class="nav-link">Nos Spécialités</a></li>
+          <li><a href="#histoire" class="nav-link">Notre Histoire</a></li>
+          <li><a href="#carte" class="nav-link">Galerie</a></li>
+          <li><a href="#commander" class="nav-link">Commander</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#carte" class="icon-btn" aria-label="Rechercher">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7" />
+            <path d="M16 16l4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </a>
+
+        <a href="#commander" class="icon-btn cart-btn" aria-label="Ma commande">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M3.5 5h2.2l2.1 9.6a1.5 1.5 0 001.47 1.18h8.18a1.5 1.5 0 001.46-1.15L20.5 8H6.6"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="10" cy="19.5" r="1.3" fill="currentColor" />
+            <circle cx="17.5" cy="19.5" r="1.3" fill="currentColor" />
+          </svg>
+          <span class="cart-badge">0</span>
+        </a>
+
+        <a href="#commander" class="btn-order">
+          Commander
+          <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path
+              d="M3 8h10M9.5 4.5L13 8l-3.5 3.5"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1 : HÉRO ("Pâtissé avec Amour")
+         ========================================================= -->
+    <section id="accueil" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-row">
+            <span class="eyebrow-text">LA DOUCEUR À CHAQUE BOUCHÉE</span>
+            <span class="accent-line" aria-hidden="true"></span>
+          </div>
+
+          <h1 class="hero-title">
+            Pâtissé<br />avec Amour
+          </h1>
+
+          <p class="hero-subtitle">
+            Une délicieuse gamme de gâteaux, créations de mariage et pâtisseries
+            artisanales, confectionnées pour adoucir chacun de vos instants.
+          </p>
+
+          <a href="#carte" class="btn-primary-pill">
+            Découvrir le Menu
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path
+                d="M3 8h10M9.5 4.5L13 8l-3.5 3.5"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-arch-glow" aria-hidden="true"></div>
+          <svg class="sparkle sparkle-top-left" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L14.3 9.7L22 12L14.3 14.3L12 22L9.7 14.3L2 12L9.7 9.7L12 2Z" fill="#B86B43" />
+          </svg>
+          <svg class="sparkle sparkle-mid-right" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L14.3 9.7L22 12L14.3 14.3L12 22L9.7 14.3L2 12L9.7 9.7L12 2Z" fill="#3C1C0E" />
+          </svg>
+          <div class="hero-image-frame">
+            <img
+              src="assets/img/hero-pastries.jpg"
+              alt="Assortiment de gâteau au chocolat, cupcake vanille et croissant artisanal sur piédestaux"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2 : NOS SPÉCIALITÉS ("Our Specials")
+         ========================================================= -->
+    <section id="specialites" class="specials-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-heading-group">
+            <div class="section-title-line">
+              <h2 class="section-title">Nos Spécialités</h2>
+              <span class="accent-line accent-line-lg" aria-hidden="true"></span>
+            </div>
+            <p class="section-subtitle">Nos créations coup de cœur, adorées de tous.</p>
+          </div>
+
+          <div class="carousel-arrows" aria-label="Navigation des spécialités">
+            <a href="#specialites" class="circle-arrow-btn" aria-label="Précédent">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path
+                  d="M12.5 8h-9M7 4.5L3.5 8 7 11.5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a href="#specialites" class="circle-arrow-btn" aria-label="Suivant">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path
+                  d="M3.5 8h9M9 4.5L12.5 8 9 11.5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="specials-grid">
+          <article class="special-card">
+            <div class="arch-thumb">
+              <img src="assets/img/thumbs/11-trompe-l-il-pistache.jpg" alt="Trompe-l&#x27;œil pistache" loading="lazy" />
+            </div>
+            <div class="special-card-body">
+              <h3 class="product-name">Trompe-l&#x27;œil pistache</h3>
+              <div class="product-footer">
+                <span class="product-price">14,00 DT</span>
+                <a href="#commander" class="mini-cart-btn" data-add="11" aria-label="Ajouter Trompe-l&#x27;œil pistache à la commande">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M3 4.5h1.8l1.7 7.8a1.2 1.2 0 001.18.95h6.6a1.2 1.2 0 001.17-.92l1.25-5.33H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="8.2" cy="16.2" r="1.1" fill="currentColor" />
+                    <circle cx="14.2" cy="16.2" r="1.1" fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="special-card">
+            <div class="arch-thumb">
+              <img src="assets/img/thumbs/19-cheesecake-framboise.jpg" alt="Cheesecake framboise" loading="lazy" />
+            </div>
+            <div class="special-card-body">
+              <h3 class="product-name">Cheesecake framboise</h3>
+              <div class="product-footer">
+                <span class="product-price">8,00 DT</span>
+                <a href="#commander" class="mini-cart-btn" data-add="19" aria-label="Ajouter Cheesecake framboise à la commande">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M3 4.5h1.8l1.7 7.8a1.2 1.2 0 001.18.95h6.6a1.2 1.2 0 001.17-.92l1.25-5.33H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="8.2" cy="16.2" r="1.1" fill="currentColor" />
+                    <circle cx="14.2" cy="16.2" r="1.1" fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="special-card">
+            <div class="arch-thumb">
+              <img src="assets/img/thumbs/23-tiramisu.jpg" alt="Tiramisu" loading="lazy" />
+            </div>
+            <div class="special-card-body">
+              <h3 class="product-name">Tiramisu</h3>
+              <div class="product-footer">
+                <span class="product-price">15,00 DT</span>
+                <a href="#commander" class="mini-cart-btn" data-add="23" aria-label="Ajouter Tiramisu à la commande">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M3 4.5h1.8l1.7 7.8a1.2 1.2 0 001.18.95h6.6a1.2 1.2 0 001.17-.92l1.25-5.33H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="8.2" cy="16.2" r="1.1" fill="currentColor" />
+                    <circle cx="14.2" cy="16.2" r="1.1" fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="special-card">
+            <div class="arch-thumb">
+              <img src="assets/img/thumbs/31-croissant-chocolat.jpg" alt="Croissant chocolat" loading="lazy" />
+            </div>
+            <div class="special-card-body">
+              <h3 class="product-name">Croissant chocolat</h3>
+              <div class="product-footer">
+                <span class="product-price">2,20 DT</span>
+                <a href="#commander" class="mini-cart-btn" data-add="31" aria-label="Ajouter Croissant chocolat à la commande">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M3 4.5h1.8l1.7 7.8a1.2 1.2 0 001.18.95h6.6a1.2 1.2 0 001.17-.92l1.25-5.33H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="8.2" cy="16.2" r="1.1" fill="currentColor" />
+                    <circle cx="14.2" cy="16.2" r="1.1" fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="special-card">
+            <div class="arch-thumb">
+              <img src="assets/img/thumbs/66-baklawa-amande.jpg" alt="Baklawa amande" loading="lazy" />
+            </div>
+            <div class="special-card-body">
+              <h3 class="product-name">Baklawa amande</h3>
+              <div class="product-footer">
+                <span class="product-price">65,00 DT</span>
+                <a href="#commander" class="mini-cart-btn" data-add="66" aria-label="Ajouter Baklawa amande à la commande">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M3 4.5h1.8l1.7 7.8a1.2 1.2 0 001.18.95h6.6a1.2 1.2 0 001.17-.92l1.25-5.33H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="8.2" cy="16.2" r="1.1" fill="currentColor" />
+                    <circle cx="14.2" cy="16.2" r="1.1" fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3 : NOTRE MENU ("Our Menu")
+         ========================================================= -->
+    <section id="carte" class="menu-section">
+      <div class="container">
+        <div class="section-header-row menu-header-row">
+          <div class="section-heading-group">
+            <div class="section-title-line">
+              <h2 class="section-title">Notre Menu</h2>
+              <span class="accent-line accent-line-lg" aria-hidden="true"></span>
+            </div>
+            <p class="section-subtitle">Trouvez votre douceur préférée.</p>
+          </div>
+
+          <div class="menu-tabs" role="tablist" aria-label="Catégories du menu">
+            <a href="#catalogue" class="menu-tab active" data-cat="Gâteaux &amp; entremets">Gâteaux</a>
+            <a href="#catalogue" class="menu-tab" data-cat="Pâtisserie tunisienne">Tunisienne</a>
+            <a href="#catalogue" class="menu-tab" data-cat="Viennoiseries">Viennoiseries</a>
+            <a href="#catalogue" class="menu-tab" data-cat="Biscuits &amp; petits fours">Biscuits</a>
+            <a href="#catalogue" class="menu-tab" data-cat="Pâtisserie salée">Salé</a>
+            <a href="#catalogue" class="menu-tab" data-cat="Tartes">Tartes</a>
+          </div>
+        </div>
+
+        <div class="menu-showcase-outer">
+          <a href="#carte" class="showcase-chevron left" aria-label="Produit précédent">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path
+                d="M10 12L6 8l4-4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+
+          <div class="menu-showcase-card">
+            <div class="menu-featured-info">
+              <div class="featured-heading-wrap">
+                <h3 class="featured-title">
+                  Royal
+                </h3>
+                <svg class="sparkle sparkle-featured" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 2L14.3 9.7L22 12L14.3 14.3L12 22L9.7 14.3L2 12L9.7 9.7L12 2Z" fill="#D58B5D" />
+                </svg>
+              </div>
+              <p class="featured-desc">
+                Une création de la maison Ablas Sweet &amp; Wedding, préparée avec soin et à commander dès maintenant.
+              </p>
+              <p class="featured-price">45,00 DT</p>
+              <a href="#commander" class="btn-primary-pill btn-add-cart" data-add="81">
+                Ajouter au Panier
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path
+                    d="M3 8h10M9.5 4.5L13 8l-3.5 3.5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <div class="menu-featured-visual">
+              <img
+                src="assets/img/thumbs/81-royal.jpg"
+                alt="Royal"
+              />
+            </div>
+
+            <div class="menu-mini-grid">
+              <article class="menu-mini-card">
+                <div class="mini-arch-thumb">
+                  <img
+                    src="assets/img/thumbs/14-dome-chocolat-noisette.jpg"
+                    alt="Dôme chocolat noisette"
+                  />
+                </div>
+                <h4 class="mini-title">Dôme chocolat noisette</h4>
+                <span class="mini-price">7,00 DT</span>
+              </article>
+
+              <article class="menu-mini-card">
+                <div class="mini-arch-thumb">
+                  <img
+                    src="assets/img/thumbs/22-cheesecake-speculoos.jpg"
+                    alt="Cheesecake spéculoos"
+                  />
+                </div>
+                <h4 class="mini-title">Cheesecake spéculoos</h4>
+                <span class="mini-price">8,50 DT</span>
+              </article>
+
+              <article class="menu-mini-card">
+                <div class="mini-arch-thumb">
+                  <img
+                    src="assets/img/thumbs/28-brownies-pistache.jpg"
+                    alt="Brownies pistache"
+                  />
+                </div>
+                <h4 class="mini-title">Brownies pistache</h4>
+                <span class="mini-price">5,00 DT</span>
+              </article>
+            </div>
+          </div>
+
+          <a href="#carte" class="showcase-chevron right" aria-label="Produit suivant">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path
+                d="M6 12l4-4-4-4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION : TOUS NOS PRODUITS (catalogue complet, prix en DT)
+         ========================================================= -->
+    <section id="catalogue" class="specials-section catalogue-section">
+      <div class="container">
+        <div class="section-header-row menu-header-row">
+          <div class="section-heading-group">
+            <div class="section-title-line">
+              <h2 class="section-title">Tous nos Produits</h2>
+              <span class="accent-line accent-line-lg" aria-hidden="true"></span>
+            </div>
+            <p class="section-subtitle">Tous nos prix sont en dinars tunisiens (DT).</p>
+          </div>
+          <div class="menu-tabs" id="cat-tabs" aria-label="Catégories de produits"></div>
+        </div>
+        <div class="specials-grid" id="catalogue-grid"></div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         SECTION 4 : NOTRE HISTOIRE ("Our Story")
+         ========================================================= -->
+    <section id="histoire" class="story-section">
+      <div class="container story-grid">
+        <div class="story-photo-arch">
+          <img
+            src="assets/img/story-bakery.jpg"
+            alt="Vitrine de pâtisseries artisanales et macarons chez Ablas"
+          />
+        </div>
+
+        <div class="story-panel">
+          <div class="story-copy">
+            <div class="section-title-line">
+              <h2 class="section-title">Notre Histoire</h2>
+              <span class="accent-line" aria-hidden="true"></span>
+            </div>
+            <p class="story-text">
+              Depuis ses débuts, Ablas Sweet &amp; Wedding partage le bonheur à
+              travers des pâtisseries fraîchement préparées, des gâteaux de
+              mariage raffinés et des instants empreints de douceur.
+            </p>
+            <a href="#histoire" class="btn-outline-pill">
+              En Savoir Plus
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path
+                  d="M3 8h10M9.5 4.5L13 8l-3.5 3.5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <div class="story-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 18h16M5.5 18v-4.5A2.5 2.5 0 018 11h8a2.5 2.5 0 012.5 2.5V18M8 11V8.5A1.5 1.5 0 019.5 7h5A1.5 1.5 0 0116 8.5V11M12 4.5v2"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="highlight-text">
+                <strong>40+ Ans</strong>
+                <span>de Savoir-Faire</span>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 19.5s-7-4.5-7-9.6a4.1 4.1 0 017-2.7 4.1 4.1 0 017 2.7c0 5.1-7 9.6-7 9.6z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="highlight-text">
+                <strong>100K+ Clients</strong>
+                <span>Comblés</span>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 3.8l2.5 5.1 5.6.8-4.1 4 1 5.6-5-2.6-5 2.6 1-5.6-4.1-4 5.6-.8L12 3.8z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="highlight-text">
+                <strong>Qualité Premium</strong>
+                <span>Toujours</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION : COMMANDER (formulaire → WhatsApp)
+         ========================================================= -->
+    <section id="commander" class="order-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-heading-group">
+            <div class="section-title-line">
+              <h2 class="section-title">Commander</h2>
+              <span class="accent-line accent-line-lg" aria-hidden="true"></span>
+            </div>
+            <p class="section-subtitle">Wedding cake concept · Cake designer — Tél : 90 266 233. Remplissez le formulaire, votre demande part sur WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="order-layout">
+          <form id="order-form" class="order-card" novalidate>
+            <div class="field">
+              <label for="o-type">Type de commande *</label>
+              <select id="o-type">
+                <option>Wedding cake / Gâteau de mariage</option>
+                <option>Gâteau personnalisé (anniversaire, fiançailles…)</option>
+                <option>Desserts pour événement</option>
+                <option>Pâtisserie du catalogue</option>
+                <option>Autre demande</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="o-nom">Nom et prénom *</label><input id="o-nom" autocomplete="name" placeholder="Votre nom" /></div>
+              <div class="field"><label for="o-tel">Téléphone *</label><input id="o-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ex : 20 123 456" /></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="o-date">Date de l'événement *</label><input id="o-date" type="date" /></div>
+              <div class="field"><label for="o-heure">Heure souhaitée</label><input id="o-heure" type="time" /></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="o-mode">Réception</label>
+                <select id="o-mode"><option>Retrait en boutique</option><option>Livraison</option></select></div>
+              <div class="field"><label for="o-pers">Nombre de personnes</label><input id="o-pers" type="number" min="1" placeholder="Ex : 50" /></div>
+            </div>
+            <div class="field" id="o-adr-box" hidden><label for="o-adr">Adresse de livraison</label><input id="o-adr" placeholder="Adresse, ville" /></div>
+            <div class="field-row">
+              <div class="field"><label for="o-theme">Thème / couleurs / saveurs</label><input id="o-theme" placeholder="Ex : blanc &amp; doré, vanille-framboise" /></div>
+              <div class="field"><label for="o-budget">Budget (DT)</label><input id="o-budget" type="number" min="0" inputmode="numeric" placeholder="Optionnel" /></div>
+            </div>
+            <div class="field"><label for="o-msg">Détails supplémentaires</label>
+              <textarea id="o-msg" rows="4" placeholder="Nombre d'étages, inscription sur le gâteau, allergies… (vous pourrez envoyer vos photos d'inspiration sur WhatsApp)"></textarea></div>
+            <p class="order-error" id="o-err" role="alert"></p>
+            <button type="submit" class="btn-primary-pill btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Envoyer sur WhatsApp</button>
+          </form>
+
+          <aside class="order-card order-recap">
+            <h3 class="recap-title">Ma sélection</h3>
+            <div id="o-recap"></div>
+            <p class="recap-note">Prix indicatifs, confirmés par la boutique. Ajoutez des produits avec le bouton panier des cartes ci-dessus.</p>
+            <ul class="recap-contact">
+              <li><i class="fa-solid fa-location-dot"></i> <a href="https://maps.app.goo.gl/xZWmrUmXEbGdHAA86" target="_blank" rel="noopener">Notre localisation (Google Maps)</a></li>
+              <li><i class="fa-solid fa-phone"></i> <a href="tel:+21690266233">90 266 233</a></li>
+              <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/21690266233" target="_blank" rel="noopener">WhatsApp</a></li>
+              <li><i class="fa-brands fa-instagram"></i> <a href="https://www.instagram.com/ablas_sweet_wedding/" target="_blank" rel="noopener">@ablas_sweet_wedding</a></li>
+              <li><i class="fa-brands fa-tiktok"></i> <a href="https://www.tiktok.com/@ablas.sweet.weddi" target="_blank" rel="noopener">@ablas.sweet.weddi</a></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION PIED DE PAGE (FOOTER)
+       ========================================================= -->
+  <footer id="contact" class="footer-section">
+    <!-- 1. BANDEAU NEWSLETTER (Forme organique + Arche + Étagère pêche) -->
+    <div class="newsletter-wrapper">
+      <div class="newsletter-bar">
+        <svg class="newsletter-wave-bg" viewBox="0 0 1200 156" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="nlPeachShelf" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#431c0d" stop-opacity="0" />
+              <stop offset="25%" stop-color="#e39c70" stop-opacity="0.88" />
+              <stop offset="65%" stop-color="#f7c8a6" stop-opacity="0.96" />
+              <stop offset="100%" stop-color="#d78759" stop-opacity="0.85" />
+            </linearGradient>
+            <clipPath id="nlClip">
+              <path d="M62,32 C220,26 420,30 620,24 C760,20 855,22 925,46 C968,60 995,52 1035,28 C1082,0 1142,4 1166,46 C1184,78 1178,118 1166,144 L62,144 C26,144 4,119 4,88 C4,56 28,33 62,32 Z" />
+            </clipPath>
+          </defs>
+
+          <!-- Silhouette organique chocolat -->
+          <path
+            d="M62,32 C220,26 420,30 620,24 C760,20 855,22 925,46 C968,60 995,52 1035,28 C1082,0 1142,4 1166,46 C1184,78 1178,118 1166,144 L62,144 C26,144 4,119 4,88 C4,56 28,33 62,32 Z"
+            fill="#431c0d"
+          />
+
+          <g clip-path="url(#nlClip)">
+            <!-- Étagère lumineuse pêche sous le macaron et la tasse -->
+            <path d="M770,110 L1185,110 L1185,146 L770,146 Z" fill="url(#nlPeachShelf)" />
+            <!-- Arches décoratives fines à droite -->
+            <path
+              d="M1044,144 L1044,62 A58,58 0 0 1 1160,62 L1160,144"
+              fill="none"
+              stroke="#8b5232"
+              stroke-width="1.3"
+              opacity="0.75"
+            />
+            <path
+              d="M1056,144 L1056,66 A46,46 0 0 1 1148,66 L1148,144"
+              fill="none"
+              stroke="#8b5232"
+              stroke-width="1"
+              opacity="0.55"
+            />
+          </g>
+
+          <!-- Étoiles scintillantes -->
+          <path d="M902,78 L904,84 L910,86 L904,88 L902,94 L900,88 L894,86 L900,84 Z" fill="#e29463" />
+          <path d="M956,28 L957.6,32.5 L962,34 L957.6,35.5 L956,40 L954.4,35.5 L950,34 L954.4,32.5 Z" fill="#f0b68c" />
+          <path d="M1134,62 L1136,68 L1142,70 L1136,72 L1134,78 L1132,72 L1126,70 L1132,68 Z" fill="#e29463" />
+        </svg>
+
+        <div class="newsletter-text">
+          <h2>Restez Doux,<br />Restez Informés</h2>
+        </div>
+
+        <form class="newsletter-form" action="#contact" method="post">
+          <label for="newsletter-email" class="sr-only">Entrez votre adresse e-mail</label>
+          <input
+            id="newsletter-email"
+            type="email"
+            placeholder="Entrez votre adresse e-mail"
+            required
+          />
+          <button type="submit">S'inscrire <span>&rarr;</span></button>
+        </form>
+
+        <!-- Image Café Latte & Macaron -->
+        <div class="newsletter-image-slot">
+          <img
+            src="assets/img/coffee-macaron.png"
+            alt="Tasse de café latte et macaron rose"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. VAGUE SUPÉRIEURE -->
+    <div class="wave-top" aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+        <path
+          d="M0,18 C110,18 165,64 275,64 C385,64 445,26 575,26 C695,26 745,60 865,60 C975,60 1030,22 1150,22 C1255,22 1320,68 1440,12 L1440,96 L0,96 Z"
+          fill="#431c0d"
+        ></path>
+      </svg>
+    </div>
+
+    <!-- 3. CONTENU PRINCIPAL DU FOOTER -->
+    <div class="footer-main">
+      <div class="footer-container">
+        <!-- Logo Ablas & Slogan -->
+        <div class="footer-brand">
+          <a href="#top" class="footer-brand-logo" aria-label="Ablas Sweet & Wedding - Accueil">
+            <img
+              src="assets/img/logo-ablas-gold.png"
+              alt="Ablas Sweet & Wedding"
+              class="footer-logo-img"
+            />
+          </a>
+          <div class="brand-divider" aria-hidden="true"></div>
+          <p class="brand-tagline">La vie est plus douce<br />chez Ablas</p>
+        </div>
+
+        <!-- Liens Rapides -->
+        <div class="footer-col">
+          <h3>Liens Rapides</h3>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#carte">Menu</a></li>
+            <li><a href="#specialites">Nos Spécialités</a></li>
+            <li><a href="#histoire">Notre Histoire</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Aide & Support -->
+        <div class="footer-col">
+          <h3>Aide &amp; Support</h3>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#cgv">Conditions Générales</a></li>
+            <li><a href="#confidentialite">Politique de Confidentialité</a></li>
+            <li><a href="#livraison">Politique de Livraison</a></li>
+          </ul>
+        </div>
+
+        <!-- Nous Visiter -->
+        <div class="footer-col contact-col">
+          <h3>Nous Visiter</h3>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>Ablas Sweet &amp; Wedding<br />Wedding cake concept · Cake designer<br /><a href="https://maps.app.goo.gl/xZWmrUmXEbGdHAA86" target="_blank" rel="noopener">Voir sur Google Maps</a></span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+21690266233">90 266 233</a> · <a href="https://wa.me/21690266233" target="_blank" rel="noopener">WhatsApp</a>
+            </li>
+            <li>
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              <span>Commandes via WhatsApp &amp; téléphone</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Suivez-Nous -->
+        <div class="footer-col social-col">
+          <h3>Suivez-Nous</h3>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/ablas_sweet_wedding/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@ablas.sweet.weddi" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. VAGUE INFÉRIEURE & CROISSANT -->
+    <div class="wave-bottom">
+      <div class="croissant-image-slot">
+        <img
+          src="assets/img/croissant.png"
+          alt="Croissant artisanal et truffes au chocolat"
+        />
+      </div>
+
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0,45 C220,10 380,95 620,65 C860,35 1020,95 1240,30 C1340,0 1400,20 1440,35 L1440,110 L0,110 Z"
+          fill="#ffe9dc"
+        ></path>
+      </svg>
+
+      <a href="#top" class="scroll-top-btn" aria-label="Retour en haut">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+  <script>
+(function () {
+  var WA_NUMBER = "21690266233"; // +216 90 266 233
+  var PRODUCTS = [{"id": 1, "name": "Opéra", "cat": "Gâteaux & entremets", "price": 5.0, "img": "assets/img/thumbs/01-opera.jpg"}, {"id": 2, "name": "Russe noisette", "cat": "Gâteaux & entremets", "price": 7.0, "img": "assets/img/thumbs/02-russe-noisette.jpg"}, {"id": 3, "name": "Russe pistache", "cat": "Gâteaux & entremets", "price": 9.0, "img": "assets/img/thumbs/03-russe-pistache.jpg"}, {"id": 4, "name": "Russe pistache framboise", "cat": "Gâteaux & entremets", "price": 10.0, "img": "assets/img/thumbs/04-russe-pistache-framboise.jpg"}, {"id": 5, "name": "Spéculoos", "cat": "Gâteaux & entremets", "price": 7.0, "img": "assets/img/thumbs/05-speculoos.jpg"}, {"id": 6, "name": "Carrément", "cat": "Gâteaux & entremets", "price": 6.5, "img": "assets/img/thumbs/06-carrement.jpg"}, {"id": 7, "name": "Trompe-l'œil noisette", "cat": "Gâteaux & entremets", "price": 10.0, "img": "assets/img/thumbs/07-trompe-l-il-noisette.jpg"}, {"id": 8, "name": "Trompe-l'œil framboise", "cat": "Gâteaux & entremets", "price": 12.0, "img": "assets/img/thumbs/08-trompe-l-il-framboise.jpg"}, {"id": 9, "name": "Trompe-l'œil mangue", "cat": "Gâteaux & entremets", "price": 12.0, "img": "assets/img/thumbs/09-trompe-l-il-mangue.jpg"}, {"id": 10, "name": "Trompe-l'œil vanille", "cat": "Gâteaux & entremets", "price": 11.0, "img": "assets/img/thumbs/10-trompe-l-il-vanille.jpg"}, {"id": 11, "name": "Trompe-l'œil pistache", "cat": "Gâteaux & entremets", "price": 14.0, "img": "assets/img/thumbs/11-trompe-l-il-pistache.jpg"}, {"id": 12, "name": "Dôme chocolat", "cat": "Gâteaux & entremets", "price": 6.0, "img": "assets/img/thumbs/12-dome-chocolat.jpg"}, {"id": 13, "name": "Dôme pistache framboise", "cat": "Gâteaux & entremets", "price": 8.0, "img": "assets/img/thumbs/13-dome-pistache-framboise.jpg"}, {"id": 14, "name": "Dôme chocolat noisette", "cat": "Gâteaux & entremets", "price": 7.0, "img": "assets/img/thumbs/14-dome-chocolat-noisette.jpg"}, {"id": 15, "name": "Roulé pistache", "cat": "Gâteaux & entremets", "price": 5.0, "img": "assets/img/thumbs/15-roule-pistache.jpg"}, {"id": 16, "name": "Roulé vanille", "cat": "Gâteaux & entremets", "price": 5.0, "img": "assets/img/thumbs/16-roule-vanille.jpg"}, {"id": 17, "name": "Roulé chocolat", "cat": "Gâteaux & entremets", "price": 5.0, "img": "assets/img/thumbs/17-roule-chocolat.jpg"}, {"id": 18, "name": "Cheesecake citron", "cat": "Cheesecakes", "price": 6.0, "img": "assets/img/thumbs/18-cheesecake-citron.jpg"}, {"id": 19, "name": "Cheesecake framboise", "cat": "Cheesecakes", "price": 8.0, "img": "assets/img/thumbs/19-cheesecake-framboise.jpg"}, {"id": 20, "name": "Cheesecake chocolat", "cat": "Cheesecakes", "price": 7.5, "img": "assets/img/thumbs/20-cheesecake-chocolat.jpg"}, {"id": 21, "name": "Cheesecake vanille", "cat": "Cheesecakes", "price": 6.5, "img": "assets/img/thumbs/21-cheesecake-vanille.jpg"}, {"id": 22, "name": "Cheesecake spéculoos", "cat": "Cheesecakes", "price": 8.5, "img": "assets/img/thumbs/22-cheesecake-speculoos.jpg"}, {"id": 23, "name": "Tiramisu", "cat": "Desserts & pâtisseries individuelles", "price": 15.0, "img": "assets/img/thumbs/23-tiramisu.jpg"}, {"id": 24, "name": "Mille-feuille", "cat": "Desserts & pâtisseries individuelles", "price": 2.0, "img": "assets/img/thumbs/24-mille-feuille.jpg"}, {"id": 25, "name": "Éclair noisette", "cat": "Desserts & pâtisseries individuelles", "price": 2.5, "img": ""}, {"id": 26, "name": "Éclair vanille chocolat", "cat": "Desserts & pâtisseries individuelles", "price": 2.5, "img": "assets/img/thumbs/26-eclair-vanille-chocolat.jpg"}, {"id": 27, "name": "Brownies chocolat noisette", "cat": "Desserts & pâtisseries individuelles", "price": 4.0, "img": "assets/img/thumbs/27-brownies-chocolat-noisette.jpg"}, {"id": 28, "name": "Brownies pistache", "cat": "Desserts & pâtisseries individuelles", "price": 5.0, "img": "assets/img/thumbs/28-brownies-pistache.jpg"}, {"id": 29, "name": "Brownies spéculoos", "cat": "Desserts & pâtisseries individuelles", "price": 4.0, "img": "assets/img/thumbs/29-brownies-speculoos.jpg"}, {"id": 30, "name": "Pain chocolat", "cat": "Viennoiseries", "price": 2.0, "img": "assets/img/thumbs/30-pain-chocolat.jpg"}, {"id": 31, "name": "Croissant chocolat", "cat": "Viennoiseries", "price": 2.2, "img": "assets/img/thumbs/31-croissant-chocolat.jpg"}, {"id": 32, "name": "Crème d'amande", "cat": "Viennoiseries", "price": 2.5, "img": "assets/img/thumbs/32-creme-d-amande.jpg"}, {"id": 33, "name": "Pain suisse", "cat": "Viennoiseries", "price": 2.0, "img": "assets/img/thumbs/33-pain-suisse.jpg"}, {"id": 34, "name": "Papillon", "cat": "Viennoiseries", "price": 2.5, "img": "assets/img/thumbs/34-papillon.jpg"}, {"id": 35, "name": "Croissant nature", "cat": "Viennoiseries", "price": 1.8, "img": "assets/img/thumbs/35-croissant-nature.jpg"}, {"id": 36, "name": "Rolls pistache", "cat": "Viennoiseries", "price": 5.5, "img": "assets/img/thumbs/36-rolls-pistache.jpg"}, {"id": 37, "name": "Rolls chocolat", "cat": "Viennoiseries", "price": 4.5, "img": "assets/img/thumbs/37-rolls-chocolat.jpg"}, {"id": 38, "name": "Rolls noisette", "cat": "Viennoiseries", "price": 4.5, "img": "assets/img/thumbs/38-rolls-noisette.jpg"}, {"id": 39, "name": "Rolls spéculoos", "cat": "Viennoiseries", "price": 4.5, "img": "assets/img/thumbs/39-rolls-speculoos.jpg"}, {"id": 40, "name": "Chnek", "cat": "Viennoiseries", "price": 2.0, "img": "assets/img/thumbs/40-chnek.jpg"}, {"id": 41, "name": "Croissant céréales", "cat": "Viennoiseries", "price": 3.0, "img": "assets/img/thumbs/41-croissant-cereales.jpg"}, {"id": 42, "name": "Pâté poulet", "cat": "Pâtisserie salée", "price": 1.8, "img": "assets/img/thumbs/42-pate-poulet.jpg"}, {"id": 43, "name": "Pâté thon", "cat": "Pâtisserie salée", "price": 1.5, "img": "assets/img/thumbs/43-pate-thon.jpg"}, {"id": 44, "name": "Pâté fromage", "cat": "Pâtisserie salée", "price": 1.5, "img": "assets/img/thumbs/44-pate-fromage.jpg"}, {"id": 45, "name": "Soufflé", "cat": "Pâtisserie salée", "price": 2.0, "img": "assets/img/thumbs/45-souffle.jpg"}, {"id": 46, "name": "Sandwich", "cat": "Pâtisserie salée", "price": 3.0, "img": "assets/img/thumbs/46-sandwich.jpg"}, {"id": 47, "name": "Pizza tranche (100 g)", "cat": "Pâtisserie salée", "price": 2.5, "img": "assets/img/thumbs/47-pizza-tranche-100-g.jpg"}, {"id": 48, "name": "Cake chocolat", "cat": "Cakes & cupcakes", "price": 10.0, "img": "assets/img/thumbs/48-cake-chocolat.jpg"}, {"id": 49, "name": "Cake vanille", "cat": "Cakes & cupcakes", "price": 10.0, "img": "assets/img/thumbs/49-cake-vanille.jpg"}, {"id": 50, "name": "Cake cacahuète", "cat": "Cakes & cupcakes", "price": 11.0, "img": "assets/img/thumbs/50-cake-cacahuete.jpg"}, {"id": 51, "name": "Mini cupcake vanille", "cat": "Cakes & cupcakes", "price": 1.2, "img": "assets/img/thumbs/51-mini-cupcake-vanille.jpg"}, {"id": 52, "name": "Kaak warka", "cat": "Pâtisserie tunisienne", "price": 50.0, "img": "assets/img/thumbs/52-kaak-warka.jpg"}, {"id": 53, "name": "غريبة حمص", "cat": "Pâtisserie tunisienne", "price": 25.0, "img": "assets/img/thumbs/53-p.jpg"}, {"id": 54, "name": "غريبة درع", "cat": "Pâtisserie tunisienne", "price": 35.0, "img": "assets/img/thumbs/54-p.jpg"}, {"id": 55, "name": "غريبة بيضاء", "cat": "Pâtisserie tunisienne", "price": 25.0, "img": "assets/img/thumbs/55-p.jpg"}, {"id": 56, "name": "حمص بالفاكهة", "cat": "Pâtisserie tunisienne", "price": 35.0, "img": "assets/img/thumbs/56-p.jpg"}, {"id": 57, "name": "حمص (Healthy)", "cat": "Pâtisserie tunisienne", "price": 45.0, "img": "assets/img/thumbs/57-healthy.jpg"}, {"id": 58, "name": "درع (Healthy)", "cat": "Pâtisserie tunisienne", "price": 45.0, "img": "assets/img/thumbs/58-healthy.jpg"}, {"id": 59, "name": "درعية", "cat": "Pâtisserie tunisienne", "price": 30.0, "img": "assets/img/thumbs/59-p.jpg"}, {"id": 60, "name": "Mhancha", "cat": "Pâtisserie tunisienne", "price": 75.0, "img": "assets/img/thumbs/60-mhancha.jpg"}, {"id": 61, "name": "Samsa fruits secs", "cat": "Pâtisserie tunisienne", "price": 75.0, "img": "assets/img/thumbs/61-samsa-fruits-secs.jpg"}, {"id": 62, "name": "Samsa sésame", "cat": "Pâtisserie tunisienne", "price": 35.0, "img": "assets/img/thumbs/62-samsa-sesame.jpg"}, {"id": 63, "name": "Makroudh", "cat": "Pâtisserie tunisienne", "price": 25.0, "img": "assets/img/thumbs/63-makroudh.jpg"}, {"id": 64, "name": "Datte farcie", "cat": "Pâtisserie tunisienne", "price": 75.0, "img": "assets/img/thumbs/64-datte-farcie.jpg"}, {"id": 65, "name": "Baklawa bourgeoise", "cat": "Pâtisserie tunisienne", "price": 75.0, "img": "assets/img/thumbs/65-baklawa-bourgeoise.jpg"}, {"id": 66, "name": "Baklawa amande", "cat": "Pâtisserie tunisienne", "price": 65.0, "img": "assets/img/thumbs/66-baklawa-amande.jpg"}, {"id": 67, "name": "Zouza", "cat": "Pâtisserie tunisienne", "price": 38.0, "img": "assets/img/thumbs/67-zouza.jpg"}, {"id": 68, "name": "Biscuit", "cat": "Biscuits & petits fours", "price": 15.0, "img": "assets/img/thumbs/68-biscuit.jpg"}, {"id": 69, "name": "Biscuit fruits secs", "cat": "Biscuits & petits fours", "price": 28.0, "img": "assets/img/thumbs/69-biscuit-fruits-secs.jpg"}, {"id": 70, "name": "Cookies", "cat": "Biscuits & petits fours", "price": 42.0, "img": "assets/img/thumbs/70-cookies.jpg"}, {"id": 71, "name": "Corbeille", "cat": "Biscuits & petits fours", "price": 48.0, "img": "assets/img/thumbs/71-corbeille.jpg"}, {"id": 72, "name": "Sablé", "cat": "Biscuits & petits fours", "price": 30.0, "img": "assets/img/thumbs/72-sable.jpg"}, {"id": 73, "name": "Soleil", "cat": "Biscuits & petits fours", "price": 30.0, "img": "assets/img/thumbs/73-soleil.jpg"}, {"id": 74, "name": "Petit four amande", "cat": "Biscuits & petits fours", "price": 50.0, "img": "assets/img/thumbs/74-petit-four-amande.jpg"}, {"id": 75, "name": "Petit four chocolat", "cat": "Biscuits & petits fours", "price": 30.0, "img": "assets/img/thumbs/75-petit-four-chocolat.jpg"}, {"id": 76, "name": "Petit four vanille", "cat": "Biscuits & petits fours", "price": 30.0, "img": "assets/img/thumbs/76-petit-four-vanille.jpg"}, {"id": 77, "name": "Tarte amande", "cat": "Tartes", "price": 5.0, "img": "assets/img/thumbs/77-tarte-amande.jpg"}, {"id": 78, "name": "Tarte Snickers", "cat": "Tartes", "price": 5.0, "img": "assets/img/thumbs/78-tarte-snickers.jpg"}, {"id": 79, "name": "Tarte noisette praliné", "cat": "Tartes", "price": 6.0, "img": "assets/img/thumbs/79-tarte-noisette-praline.jpg"}, {"id": 80, "name": "Tarte fruit", "cat": "Tartes", "price": 3.5, "img": "assets/img/thumbs/80-tarte-fruit.jpg"}, {"id": 81, "name": "Royal", "cat": "Autres pâtisseries", "price": 45.0, "img": "assets/img/thumbs/81-royal.jpg"}];
+  var cart = {};
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (t) { return String(t).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); };
+  var dt = function (n) { return n.toLocaleString("fr-FR", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + " DT"; };
+  var byId = {}; PRODUCTS.forEach(function (p) { byId[p.id] = p; });
+  var cats = ["Tous"].concat(PRODUCTS.map(function (p) { return p.cat; }).filter(function (c, i, a) { return a.indexOf(c) === i; }));
+  var current = "Tous";
+  var CART = '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 4.5h1.8l1.7 7.8a1.2 1.2 0 001.18.95h6.6a1.2 1.2 0 001.17-.92l1.25-5.33H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8.2" cy="16.2" r="1.1" fill="currentColor"/><circle cx="14.2" cy="16.2" r="1.1" fill="currentColor"/></svg>';
+
+  function renderTabs() {
+    $("cat-tabs").innerHTML = cats.map(function (c) {
+      return '<button type="button" class="menu-tab' + (c === current ? " active" : "") + '" data-c="' + esc(c) + '">' + esc(c) + "</button>";
+    }).join("");
+  }
+  function renderGrid() {
+    $("catalogue-grid").innerHTML = PRODUCTS.filter(function (p) { return current === "Tous" || p.cat === current; }).map(function (p) {
+      return '<article class="special-card"><div class="arch-thumb">' + (p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" />' : "") +
+        '</div><div class="special-card-body"><h3 class="product-name">' + esc(p.name) + '</h3><div class="product-footer"><span class="product-price">' + dt(p.price) +
+        '</span><a href="#commander" class="mini-cart-btn" data-add="' + p.id + '" aria-label="Ajouter ' + esc(p.name) + ' à la commande">' + CART + "</a></div></div></article>";
+    }).join("");
+  }
+  function items() { return PRODUCTS.filter(function (p) { return cart[p.id]; }).map(function (p) { return {p: p, q: cart[p.id]}; }); }
+  function total() { return items().reduce(function (s, x) { return s + x.q * x.p.price; }, 0); }
+  function renderRecap() {
+    var it = items(), count = it.reduce(function (s, x) { return s + x.q; }, 0);
+    var badge = document.querySelector(".cart-badge"); if (badge) badge.textContent = count;
+    if (!it.length) { $("o-recap").innerHTML = '<p class="recap-empty">Aucun produit sélectionné pour le moment.</p>'; return; }
+    $("o-recap").innerHTML = '<ul class="recap-list">' + it.map(function (x) {
+      return '<li><span class="r-name">' + esc(x.p.name) + '</span><span class="r-qty"><button type="button" data-rm="' + x.p.id + '" aria-label="Retirer">−</button>' + x.q +
+        '<button type="button" data-add="' + x.p.id + '" aria-label="Ajouter">+</button></span><span class="r-price">' + dt(x.q * x.p.price) + "</span></li>";
+    }).join("") + '</ul><div class="recap-total"><span>Total estimé</span><strong>' + dt(total()) + "</strong></div>";
+  }
+  function setCat(c) { current = c; renderTabs(); renderGrid(); }
+
+  document.addEventListener("click", function (e) {
+    var add = e.target.closest("[data-add]");
+    if (add) { var id = add.getAttribute("data-add"); cart[id] = (cart[id] || 0) + 1; renderRecap(); if (add.closest("#o-recap")) e.preventDefault(); return; }
+    var rm = e.target.closest("[data-rm]");
+    if (rm) { var r = rm.getAttribute("data-rm"); cart[r] = (cart[r] || 0) - 1; if (cart[r] <= 0) delete cart[r]; renderRecap(); return; }
+    var tab = e.target.closest("#cat-tabs [data-c]");
+    if (tab) { setCat(tab.getAttribute("data-c")); return; }
+    var link = e.target.closest("[data-cat]");
+    if (link) setCat(link.getAttribute("data-cat"));
+  });
+  $("o-mode").addEventListener("change", function () { $("o-adr-box").hidden = $("o-mode").value !== "Livraison"; });
+  var t = new Date(); t.setMinutes(t.getMinutes() - t.getTimezoneOffset()); $("o-date").min = t.toISOString().slice(0, 10);
+
+  $("order-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var nom = $("o-nom").value.trim(), tel = $("o-tel").value.trim(), date = $("o-date").value;
+    if (!nom || !tel || !date) { $("o-err").textContent = "Merci de remplir : nom, téléphone et date de l'événement."; return; }
+    if (tel.replace(/\D/g, "").length < 8) { $("o-err").textContent = "Numéro de téléphone invalide."; return; }
+    $("o-err").textContent = "";
+    var d = date.split("-"), L = [];
+    L.push("Bonjour Ablas Sweet & Wedding 👋", "Je souhaite passer une commande :", "");
+    L.push("*Type :* " + $("o-type").value);
+    L.push("*Nom :* " + nom);
+    L.push("*Téléphone :* " + tel);
+    L.push("*Date de l'événement :* " + d[2] + "/" + d[1] + "/" + d[0] + ($("o-heure").value ? " à " + $("o-heure").value : ""));
+    L.push("*Réception :* " + $("o-mode").value + ($("o-mode").value === "Livraison" && $("o-adr").value.trim() ? " — " + $("o-adr").value.trim() : ""));
+    if ($("o-pers").value) L.push("*Nombre de personnes :* " + $("o-pers").value);
+    if ($("o-theme").value.trim()) L.push("*Thème / couleurs / saveurs :* " + $("o-theme").value.trim());
+    if ($("o-budget").value) L.push("*Budget :* " + $("o-budget").value + " DT");
+    var it = items();
+    if (it.length) {
+      L.push("", "*Produits :*");
+      it.forEach(function (x) { L.push("• " + x.q + " × " + x.p.name + " (" + dt(x.p.price) + ")"); });
+      L.push("*Total estimé :* " + dt(total()));
+    }
+    if ($("o-msg").value.trim()) L.push("", "*Détails :* " + $("o-msg").value.trim());
+    L.push("", "Merci !");
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(L.join("\n")), "_blank", "noopener");
+  });
+  renderTabs(); renderGrid(); renderRecap();
+})();
+
+  </script>
+</body>
+</html>

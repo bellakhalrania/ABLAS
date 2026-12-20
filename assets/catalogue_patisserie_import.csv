@@ -1,0 +1,82 @@
+﻿Nom;Catégorie;Code-barres;Prix TTC;TVA %;Prix d'achat;Suivi stock;Stock;Alerte stock;Actif
+Opéra;Gâteaux & entremets;;5;0;0;non;0;5;oui
+Russe noisette;Gâteaux & entremets;;7;0;0;non;0;5;oui
+Russe pistache;Gâteaux & entremets;;9;0;0;non;0;5;oui
+Russe pistache framboise;Gâteaux & entremets;;10;0;0;non;0;5;oui
+Spéculoos;Gâteaux & entremets;;7;0;0;non;0;5;oui
+Carrément;Gâteaux & entremets;;6,5;0;0;non;0;5;oui
+Trompe-l'œil noisette;Gâteaux & entremets;;10;0;0;non;0;5;oui
+Trompe-l'œil framboise;Gâteaux & entremets;;12;0;0;non;0;5;oui
+Trompe-l'œil mangue;Gâteaux & entremets;;12;0;0;non;0;5;oui
+Trompe-l'œil vanille;Gâteaux & entremets;;11;0;0;non;0;5;oui
+Trompe-l'œil pistache;Gâteaux & entremets;;14;0;0;non;0;5;oui
+Dôme chocolat;Gâteaux & entremets;;6;0;0;non;0;5;oui
+Dôme pistache framboise;Gâteaux & entremets;;8;0;0;non;0;5;oui
+Dôme chocolat noisette;Gâteaux & entremets;;7;0;0;non;0;5;oui
+Roulé pistache;Gâteaux & entremets;;5;0;0;non;0;5;oui
+Roulé vanille;Gâteaux & entremets;;5;0;0;non;0;5;oui
+Roulé chocolat;Gâteaux & entremets;;5;0;0;non;0;5;oui
+Cheesecake citron;Cheesecakes;;6;0;0;non;0;5;oui
+Cheesecake framboise;Cheesecakes;;8;0;0;non;0;5;oui
+Cheesecake chocolat;Cheesecakes;;7,5;0;0;non;0;5;oui
+Cheesecake vanille;Cheesecakes;;6,5;0;0;non;0;5;oui
+Cheesecake spéculoos;Cheesecakes;;8,5;0;0;non;0;5;oui
+Tiramisu;Desserts & pâtisseries individuelles;;15;0;0;non;0;5;oui
+Mille-feuille;Desserts & pâtisseries individuelles;;2;0;0;non;0;5;oui
+Éclair noisette;Desserts & pâtisseries individuelles;;2,5;0;0;non;0;5;oui
+Éclair vanille chocolat;Desserts & pâtisseries individuelles;;2,5;0;0;non;0;5;oui
+Brownies chocolat noisette;Desserts & pâtisseries individuelles;;4;0;0;non;0;5;oui
+Brownies pistache;Desserts & pâtisseries individuelles;;5;0;0;non;0;5;oui
+Brownies spéculoos;Desserts & pâtisseries individuelles;;4;0;0;non;0;5;oui
+Pain chocolat;Viennoiseries;;2;0;0;non;0;5;oui
+Croissant chocolat;Viennoiseries;;2,2;0;0;non;0;5;oui
+Crème d'amande;Viennoiseries;;2,5;0;0;non;0;5;oui
+Pain suisse;Viennoiseries;;2;0;0;non;0;5;oui
+Papillon;Viennoiseries;;2,5;0;0;non;0;5;oui
+Croissant nature;Viennoiseries;;1,8;0;0;non;0;5;oui
+Rolls pistache;Viennoiseries;;5,5;0;0;non;0;5;oui
+Rolls chocolat;Viennoiseries;;4,5;0;0;non;0;5;oui
+Rolls noisette;Viennoiseries;;4,5;0;0;non;0;5;oui
+Rolls spéculoos;Viennoiseries;;4,5;0;0;non;0;5;oui
+Chnek;Viennoiseries;;2;0;0;non;0;5;oui
+Croissant céréales;Viennoiseries;;3;0;0;non;0;5;oui
+Pâté poulet;Pâtisserie salée;;1,8;0;0;non;0;5;oui
+Pâté thon;Pâtisserie salée;;1,5;0;0;non;0;5;oui
+Pâté fromage;Pâtisserie salée;;1,5;0;0;non;0;5;oui
+Soufflé;Pâtisserie salée;;2;0;0;non;0;5;oui
+Sandwich;Pâtisserie salée;;3;0;0;non;0;5;oui
+Pizza tranche (100 g);Pâtisserie salée;;2,5;0;0;non;0;5;oui
+Cake chocolat;Cakes & cupcakes;;10;0;0;non;0;5;oui
+Cake vanille;Cakes & cupcakes;;10;0;0;non;0;5;oui
+Cake cacahuète;Cakes & cupcakes;;11;0;0;non;0;5;oui
+Mini cupcake vanille;Cakes & cupcakes;;1,2;0;0;non;0;5;oui
+Kaak warka;Pâtisserie tunisienne;;50;0;0;non;0;5;oui
+غريبة حمص;Pâtisserie tunisienne;;25;0;0;non;0;5;oui
+غريبة درع;Pâtisserie tunisienne;;35;0;0;non;0;5;oui
+غريبة بيضاء;Pâtisserie tunisienne;;25;0;0;non;0;5;oui
+حمص بالفاكهة;Pâtisserie tunisienne;;35;0;0;non;0;5;oui
+حمص (Healthy);Pâtisserie tunisienne;;45;0;0;non;0;5;oui
+درع (Healthy);Pâtisserie tunisienne;;45;0;0;non;0;5;oui
+درعية;Pâtisserie tunisienne;;30;0;0;non;0;5;oui
+Mhancha;Pâtisserie tunisienne;;75;0;0;non;0;5;oui
+Samsa fruits secs;Pâtisserie tunisienne;;75;0;0;non;0;5;oui
+Samsa sésame;Pâtisserie tunisienne;;35;0;0;non;0;5;oui
+Makroudh;Pâtisserie tunisienne;;25;0;0;non;0;5;oui
+Datte farcie;Pâtisserie tunisienne;;75;0;0;non;0;5;oui
+Baklawa bourgeoise;Pâtisserie tunisienne;;75;0;0;non;0;5;oui
+Baklawa amande;Pâtisserie tunisienne;;65;0;0;non;0;5;oui
+Zouza;Pâtisserie tunisienne;;38;0;0;non;0;5;oui
+Biscuit;Biscuits & petits fours;;15;0;0;non;0;5;oui
+Biscuit fruits secs;Biscuits & petits fours;;28;0;0;non;0;5;oui
+Cookies;Biscuits & petits fours;;42;0;0;non;0;5;oui
+Corbeille;Biscuits & petits fours;;48;0;0;non;0;5;oui
+Sablé;Biscuits & petits fours;;30;0;0;non;0;5;oui
+Soleil;Biscuits & petits fours;;30;0;0;non;0;5;oui
+Petit four amande;Biscuits & petits fours;;50;0;0;non;0;5;oui
+Petit four chocolat;Biscuits & petits fours;;30;0;0;non;0;5;oui
+Petit four vanille;Biscuits & petits fours;;30;0;0;non;0;5;oui
+Tarte amande;Tartes;;5;0;0;non;0;5;oui
+Tarte Snickers;Tartes;;5;0;0;non;0;5;oui
+Tarte noisette praliné;Tartes;;6;0;0;non;0;5;oui
+Tarte fruit;Tartes;;3,5;0;0;non;0;5;oui
+Royal;Autres pâtisseries;;45;0;0;non;0;5;oui
